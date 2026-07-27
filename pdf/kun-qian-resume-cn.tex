@@ -1,0 +1,98 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[top=12mm,bottom=14mm,left=15mm,right=15mm]{geometry}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{fontspec}
+\usepackage{xeCJK}
+\usepackage{enumitem}
+\usepackage{array}
+
+\setmainfont{Helvetica Neue}
+\setCJKmainfont{PingFang SC}
+\newCJKfontfamily\namefont[Path=/usr/local/texlive/2020/texmf-dist/fonts/truetype/public/arphic-ttf/,AutoFakeSlant=0.05]{gkai00mp.ttf}
+\XeTeXlinebreaklocale "zh"
+\XeTeXlinebreakskip=0pt plus 1pt
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\setlist[itemize]{leftmargin=1.2em,itemsep=1pt,topsep=2pt,parsep=0pt,partopsep=0pt}
+\renewcommand{\baselinestretch}{1.03}
+\sloppy
+
+\definecolor{sectiongray}{RGB}{45,45,45}
+\definecolor{infogray}{RGB}{70,70,70}
+\newcommand{\sectiontitle}[1]{%
+  \vspace{5pt}%
+  {\large\bfseries\color{sectiongray} #1}\par\vspace{2pt}%
+  \hrule height 0.45pt\vspace{4pt}%
+}
+\newcommand{\entrytitle}[1]{{\bfseries #1}\par}
+\newcommand{\pub}[3]{%
+  \vspace{2pt}%
+  \entrytitle{#1}%
+  {\small #2}\par%
+  {\small #3}\par%
+}
+\newcommand{\roleline}[2]{\textbf{#1}\hfill #2\par}
+\newcommand{\workitem}[2]{%
+  \noindent\begin{tabular}{@{}p{30mm}@{\hspace{7mm}}p{0.74\textwidth}@{}}
+    \textbf{#1} & #2
+  \end{tabular}\par\vspace{4pt}%
+}
+
+\begin{document}
+\vspace*{-4mm}
+
+\begin{minipage}[t]{0.74\textwidth}
+  {\namefont\fontsize{30}{34}\selectfont 钱坤}\hspace{20pt}{\fontsize{15}{18}\selectfont Kun Qian}\par
+  \vspace{10pt}
+  {\large\bfseries 阿里云 - 基础设施 - 网络研发}\par
+   \vspace{10pt}
+  {\renewcommand{\arraystretch}{1.16}%
+  \begin{tabular}{@{}>{\bfseries\color{infogray}}l@{\hspace{8mm}}l@{}}
+    邮箱 & kunqian.qk@alibaba-inc.com \\
+    方向 & 智算集群网络稳定性体系建设\hspace{8mm}网络与框架协同优化 \\
+    教育经历 & 2015--2020，清华大学博士，导师：任丰原教授 \\
+         & 2011--2015，西安交通大学本科 \\
+  \end{tabular}}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.18\textwidth}
+  \vspace{-1mm}
+  \raggedleft
+  \includegraphics[width=0.78\linewidth]{/Users/qiankun/Documents/qiankun11516.github.io/assets/img/photo2.jpg}
+\end{minipage}
+
+\sectiontitle{个人简介}
+\workitem{2024.01--至今}{负责面向大规模 AI 训练与推理集群的网络监控和诊断系统建设，支撑生产环境中的稳定性保障与性能问题定位。工作重点包括基础设施可观测性，以及基础设施与训练/推理框架融合的异常诊断和自动化修复。}
+\workitem{2020.06--2023.12}{负责高性能存储场景的可预期网络方案的设计、研发、上线。全链路 QoS 方案落地 EIC/FIC。高性能网络与存储业务的联合性能优化。}
+
+
+\sectiontitle{代表成果}
+{\bfseries 2026}\par
+\pub{StriaTrace: Efficient Tracing and Diagnosis for Online LLM Inference}{Haonan Wu, Yanqing Chen, \textbf{Kun Qian}, Xue Li, Jingbo Xu, Erci Xu, Ennan Zhai, Wenyuan Yu, Guangtao Xue, Jingren Zhou.}{USENIX Symposium on Operating Systems Design and Implementation (\textbf{OSDI '26}).}
+\pub{EROICA: Online Performance Troubleshooting for Large-scale Model Training}{Yu Guan, Zhiyu Yin, Haoyu Chen, Sheng Cheng, Chaojie Yang, \textbf{Kun Qian}, Tianyin Xu, Pengcheng Zhang, Yang Zhang, Hanyu Zhao, Yong Li, Dennis Cai, Ennan Zhai.}{USENIX Symposium on Networked Systems Design and Implementation (\textbf{NSDI '26}).}
+\pub{ServeGen: Workload Characterization and Generation of Large Language Model Serving in Production}{Yuxing Xiang, Xue Li, \textbf{Kun Qian}, Yan Zhang, Wenyuan Yu, Ennan Zhai, Xin Jin, Jingren Zhou.}{USENIX Symposium on Networked Systems Design and Implementation (\textbf{NSDI '26}).}
+\pub{Come Hell or Still Water: Alleviating Tail Latency in Cloud Block Store}{Chaolei Hu, \textbf{Kun Qian}, Erci Xu, Yifan Shen, Haoran Zhang, Xue Li, Yuesheng Gu, Lingjun Zhu, Fengyuan Ren, Ennan Zhai.}{USENIX Symposium on Networked Systems Design and Implementation (\textbf{NSDI '26}).}
+\pub{Amoeba: Runtime Tensor Parallel Transformation for LLM Inference Services}{Haoyu Chen, Xue Li, \textbf{Kun Qian}（通讯）, Yu Guan, Jin Zhao, Xin Wang.}{Design Automation Conference (\textbf{DAC '26})【最佳论文提名】.}
+
+{\bfseries 2025}\par
+\pub{Aegaeon: Effective GPU Pooling for Concurrent LLM Serving on the Market}{Yuxing Xiang, Xue Li, \textbf{Kun Qian}, Yufan Yang, Diwen Zhu, Wenyuan Yu, Ennan Zhai, Xuanzhe Liu, Xin Jin, Jingren Zhou.}{ACM SIGOPS Symposium on Operating Systems Principles (\textbf{SOSP '25}).}
+\pub{SkeletonHunter: Diagnosing and Localizing Network Failures in Containerized Large Model Training}{Wei Liu, \textbf{Kun Qian}, Zhenhua Li, Tianyin Xu, Yunhao Liu, Weicheng Wang, Yun Zhang, Jiakang Li, Shuhong Zhu, Xue Li, Hongfei Xu, Fei Feng, Ennan Zhai.}{ACM SIGCOMM Conference (\textbf{SIGCOMM '25}).}
+\pub{SyCCL: Exploiting Symmetry for Efficient Collective Communication Scheduling}{Jiamin Cao, Shangfeng Shi, Jiaqi Gao, Weisen Liu, Yifan Yang, Yichi Xu, Zhilong Zheng, Yu Guan, \textbf{Kun Qian}, Ying Liu, Mingwei Xu, Tianshu Wang, Ning Wang, Jianbo Dong, Binzhang Fu, Dennis Cai, Ennan Zhai.}{ACM SIGCOMM Conference (\textbf{SIGCOMM '25}).}
+\pub{Mitigating Scalability Walls of RDMA-based Container Networks}{Wei Liu, \textbf{Kun Qian}, Zhenhua Li, Feng Qian, Tianyin Xu, Yunhao Liu, Yu Guan, Shuhong Zhu, Hongfei Xu, Lanlan Xi, Chao Qin, Ennan Zhai.}{USENIX Symposium on Networked Systems Design and Implementation (\textbf{NSDI '25}).}
+\pub{Evolution of Aegis: Fault Diagnosis for AI Model Training Service in Production}{Jianbo Dong, \textbf{Kun Qian}（共同第一作者）, Pengcheng Zhang, Zhilong Zheng, Liang Chen, Fei Feng, Yichi Xu, Yikai Zhu, Gang Lu, Xue Li, Zhihui Ren, Zhicheng Wang, Bin Luo, Peng Zhang, Yang Liu, Yanqing Chen, Yu Guan, Weicheng Wang, Chaojie Yang, Yang Zhang, Man Yuan, Hanyu Zhao, Yong Li, Zihan Zhao, Shan Li, Xianlong Zeng, Zhiping Yao, Binzhang Fu, Ennan Zhai, Wei Lin, Chao Wang, Dennis Cai.}{USENIX Symposium on Networked Systems Design and Implementation (\textbf{NSDI '25}).}
+\pub{SimAI: Unifying Architecture Design and Performance Tunning for Large-Scale Large Language Model Training with Scalability and Precision}{Xizheng Wang, Qingxu Li, Yichi Xu, Gang Lu, Dan Li, Li Chen, Heyang Zhou, Linkang Zheng, Sen Zhang, Yikai Zhu, Yang Liu, Pengcheng Zhang, \textbf{Kun Qian}, Kunling He, Jiaqi Gao, Ennan Zhai, Dennis Cai, Binzhang Fu.}{USENIX Symposium on Networked Systems Design and Implementation (\textbf{NSDI '25}).}
+
+{\bfseries 2024}\par
+\pub{Alibaba HPN: A Data Center Network for Large Language Model Training}{\textbf{Kun Qian}, Yongqing Xi, Jiamin Cao, Jiaqi Gao, Yichi Xu, Yu Guan, Binzhang Fu, Xuemei Shi, Fangbo Zhu, Rui Miao, Chao Wang, Peng Wang, Pengcheng Zhang, Xianlong Zeng, Eddie Ruan, Zhiping Yao, Ennan Zhai, Dennis Cai.}{ACM SIGCOMM Conference (\textbf{SIGCOMM '24}).}
+\pub{Crux: GPU-Efficient Communication Scheduling for Deep Learning Training}{Jiamin Cao, Yu Guan, \textbf{Kun Qian}, Jiaqi Gao, Wencong Xiao, Jianbo Dong, Binzhang Fu, Dennis Cai, Ennan Zhai.}{ACM SIGCOMM Conference (\textbf{SIGCOMM '24})【最佳论文提名】.}
+\pub{Burstable Cloud Block Storage with Data Processing Units}{Junyi Shu, \textbf{Kun Qian}, Ennan Zhai, Xuanzhe Liu, Xin Jin.}{18th USENIX Symposium on Operating Systems Design and Implementation (\textbf{OSDI '24}).}
+
+{\bfseries 2023 及以前}\par
+\pub{Predictable vFabric on Informative Data Plane}{Shuai Wang, Kaihui Gao, \textbf{Kun Qian}, Dan Li, Rui Miao, Bo Li, Yu Zhou, Ennan Zhai, Chen Sun, Jiaqi Gao, Dai Zhang, Binzhang Fu, Frank Kelly, Dennis Cai, Hongqiang Harry Liu, Ming Zhang.}{ACM SIGCOMM Conference (\textbf{SIGCOMM '22}).}
+\pub{From Luna to Solar: The Evolutions of the Compute-to-storage Networks in Alibaba Cloud}{Rui Miao, Lingjun Zhu, Shu Ma, \textbf{Kun Qian}, Shujun Zhuang, Bo Li, Shuguang Cheng, Jiaqi Gao, Yan Zhuang, Pengcheng Zhang, Rong Liu, Chao Shi, Binzhang Fu, Jiaji Zhu, Jiesheng Wu, Dennis Cai, Hongqiang Harry Liu.}{ACM SIGCOMM Conference (\textbf{SIGCOMM '22}).}
+\pub{Re-architecting Congestion Management in Lossless Ethernet}{Wenxue Cheng, \textbf{Kun Qian}, Wanchun Jiang, Tong Zhang, Fengyuan Ren.}{17th USENIX Symposium on Networked Systems Design and Implementation (\textbf{NSDI '20}).}
+\pub{Gentle Flow Control: Avoiding Deadlock in Lossless Networks}{\textbf{Kun Qian}, Wenxue Cheng, Tong Zhang, Fengyuan Ren.}{ACM SIGCOMM Conference (\textbf{SIGCOMM '19}).}
+
+\end{document}
