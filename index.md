@@ -12,7 +12,40 @@ I received my Ph.D. degree from Tsinghua University in 2020, under the guidance 
 
 # Selected Publications
 
+Machaon: Efficient Link Error Diagnosis and Repair in LLM Training Data Centers
+<br>
+**Kun Qian**, Zhilong Zheng, Yichi Xu, Liang Chen, Xue Li, Cong Luo, Xiao Kong, Chunxiao Wang, Zhicheng Wang, Qi Zhou, Zihan Zhao, Erci Xu, Chao Wang, Ennan Zhai, Dennis Cai.
+<br>
+USENIX Symposium on Networked Systems Design and Implementation (**NSDI '27**).
+
+Aletheia: Actionable Diagnosis for LLM Training Slowdowns
+<br>
+Yibo Xiao, **Kun Qian**, Zhilong Zheng, Xiao Kong, Yichi Xu, Xue Li, Yu Guan, Wenting Shen, Xin Zhang, Xiang Li, Zhibin Wang, Chengyuan Huang, Chao Wang, Ang Wang, Man Yuan, Siran Yang, Chen Tian, Ennan Zhai, Dennis Cai.
+<br>
+USENIX Symposium on Networked Systems Design and Implementation (**NSDI '27**).
+
+Ananke: Performance and Power Modeling for Prefill-Decode Disaggregated LLM Serving
+<br>
+Yan Zhang, Xue Li, **Kun Qian**, Yuxing Xiang, Wenyuan Yu, Xin Jin.
+<br>
+ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming (**PPoPP '27**).
+
+Lean: Saving OSS Network Cost by Application-Infrastructure Coordination
+\[[pdf](./pdf/atc26-Lean.pdf)\]
+<br>
+Qiankun Yue, **Kun Qian**, Jiashi Lu, Xue Li, Qingchao Luo, Weibin Yan, Zhihong Li, Jianyao Sun, Junping Liang, Yuyao Chen, Liefeng Rong, Jing Zhang, Ensheng Xu, Boyu Ying, Fanghu Zheng, Guangren Chai, Erci Xu, Yuanchao Su, Dennis Cai.
+<br>
+The 2026 ACM SIGOPS Annual Technical Conference (**ATC '26**). <span class="publication-award">🏆 Best Paper Award</span>
+
+Batched in Back: Characterizing and Optimizing Offline LLM Inference in Production with ACDC
+\[[pdf](./pdf/sosp26-ACDC.pdf)\]
+<br>
+Leping Yang, Xue Li, **Kun Qian**, Erci Xu, Mingzhen Han, Haoran Zhu, Tao He, Zuolong Yin, Ennan Zhai, Wenyuan Yu, Jingren Zhou, Guangtao Xue.
+<br>
+In Proceedings of the ACM SIGOPS Symposium on Operating Systems Principles 2026 Conference (**SOSP '26**).
+
 StriaTrace: Efficient Tracing and Diagnosis for Online LLM Inference
+\[[pdf](./pdf/osdi26-StriaTrace.pdf)\]
 <br>
 Haonan Wu, Yanqing Chen, **Kun Qian**, Xue Li, and Jingbo Xu, Erci Xu, Ennan Zhai and Wenyuan Yu, Guangtao Xue, Jingren Zhou.
 <br>
@@ -45,7 +78,7 @@ Amoeba: Runtime Tensor Parallel Transformation for LLM Inference Services
 <br>
 Haoyu Chen, Xue Li, **Kun Qian (corresponding author)**, Yu Guan2, Jin Zhao, Xin Wang.
 <br>
-Design Automation Conference (**DAC '26**).
+Design Automation Conference (**DAC '26**). <span class="publication-award publication-award--nomination">Best Paper Nomination</span>
 
 Aegaeon: Effective GPU Pooling for Concurrent LLM Serving on the Market
 \[[pdf](./pdf/sosp25-aegaeon.pdf)\]
